@@ -1,16 +1,24 @@
-## Hi there 👋
+### Opa, me chamo Gabriel 👋
 
-<!--
-**mhbPitz/mhbPitz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Desenvolvimento de Sistemas** no **SENAI** (previsão de formatura: 2027), focado em **Front End** atualmente.
 
-Here are some ideas to get you started:
+Gosto de aprender construindo projetos práticos, e hoje estou buscando um **estágio** para agregar conhecimento de mercado pro meu software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Projetos que mostram melhor minha evolução
+
+* **Consumo de API (https://github.com/mhbPitz/Uso-de-API)** — Um site que dispõe todas as API's que já consumi praticando
+* **Loja Virtual (https://github.com/mhbPitz/Loja-virtual)** — Uma página de ecommerce cuja proposta seria vender chaves da Steam (atualmente em desenvolvimento)
+
+### 🛠️ Minhas linguagens de programação
+
+* **Base que uso nos projetos:** React com JavaScript/TypeScript, SQL, Git/GitHub, HTML/CSS
+* **Estudando atualmente:** Consumo de API's com React
+
+### 📫 Entre em contato
+
+Estou aberto(a) a oportunidades de estágio e conexões na área de tecnologia:
+
+* LinkedIn: https://linkedin.com/in/seu-usuario](https://www.linkedin.com/in/gabriel-locks-alves-62432a42b
+* E-mail: mhbpitz@gmail.com
