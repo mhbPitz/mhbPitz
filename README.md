@@ -6,17 +6,17 @@ Gosto de aprender construindo projetos práticos, e hoje estou buscando um **est
 
 ---
 
-### 🚀 Projetos que mostram melhor minha evolução
+### Projetos que mostram melhor minha evolução
 
 * **Consumo de API (https://github.com/mhbPitz/Uso-de-API)** — Um site que dispõe todas as API's que já consumi praticando
 * **Loja Virtual (https://github.com/mhbPitz/Loja-virtual)** — Uma página de ecommerce cuja proposta seria vender chaves da Steam (atualmente em desenvolvimento)
 
-### 🛠️ Minhas linguagens de programação
+### Minhas linguagens de programação
 
 * **Base que uso nos projetos:** React com JavaScript/TypeScript, SQL, Git/GitHub, HTML/CSS
 * **Estudando atualmente:** Consumo de API's com React
 
-### 📫 Entre em contato
+### Entre em contato
 
 Estou aberto(a) a oportunidades de estágio e conexões na área de tecnologia:
 
