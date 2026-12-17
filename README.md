@@ -8,8 +8,8 @@ Gosto de aprender construindo projetos práticos, e hoje estou buscando um **est
 
 ### Projetos que mostram melhor minha evolução
 
-* **Consumo de API (https://github.com/mhbPitz/Uso-de-API)** — Um site que dispõe todas as API's que já consumi praticando
-* **Loja Virtual (https://github.com/mhbPitz/Loja-virtual)** — Uma página de ecommerce cuja proposta seria vender chaves da Steam (atualmente em desenvolvimento)
+* **[Consumo de API](https://github.com/mhbPitz/Consumo-De-Api)** — Um site que dispõe todas as API's que já consumi praticando
+* **[Loja Virtual](https://github.com/mhbPitz/Loja-virtual)** — Uma página de ecommerce cuja proposta seria vender chaves da Steam (atualmente em desenvolvimento)
 
 ### Minhas linguagens de programação
 
