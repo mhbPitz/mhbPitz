@@ -20,5 +20,5 @@ Gosto de aprender construindo projetos práticos, e hoje estou buscando um **est
 
 Estou aberto(a) a oportunidades de estágio e conexões na área de tecnologia:
 
-* LinkedIn: https://linkedin.com/in/seu-usuario](https://www.linkedin.com/in/gabriel-locks-alves-62432a42b
+* LinkedIn: https://www.linkedin.com/in/gabriel-locks-alves-62432a42b
 * E-mail: mhbpitz@gmail.com
